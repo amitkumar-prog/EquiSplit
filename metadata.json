@@ -1,0 +1,6 @@
+{
+  "name": "EquiSplit - Dinner Bill Splitter",
+  "description": "A precision bill splitter for group dinners and gatherings. Features exact-penny division, occasion tracking, local storage reload persistence, and responsive design across all devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
